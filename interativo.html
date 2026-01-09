@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Férias 2025</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header>
+    <h1>Férias 2025</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="interativo.html">Diversão</a>
+    </nav>
+</header>
+
+<main>
+    <h2 class="titulo-grande">Clique e Sinta as Férias</h2>
+
+    <p id="mensagem" class="frase">
+        Clique no botão e descubra uma mensagem especial 🌴
+    </p>
+
+    <br><br>
+
+    <button onclick="mudarMensagem()">Clique aqui</button>
+</main>
+
+<footer>
+    <p>As férias são o momento perfeito para descansar, sorrir e criar memórias que ficam para sempre.</p>
+</footer>
+
+<script>
+    function mudarMensagem() {
+        document.getElementById("mensagem").innerHTML =
+        "Férias são feitas de sol, sorrisos, liberdade e momentos que aquecem o coração ☀️🌊";
+    }
+</script>
+
+</body>
+</html>
